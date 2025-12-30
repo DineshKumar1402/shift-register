@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shift Manager - Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="center-screen">
+      <div class="card glass" style="width: 100%; max-width: 400px">
+        <div style="text-align: center; margin-bottom: 2rem">
+          <h1>Shift Manager</h1>
+          <p style="color: var(--text-muted)">Login to manage your schedule</p>
+        </div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required />
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%">
+            Login
+          </button>
+        </form>
+
+        <div style="margin-top: 1.5rem; text-align: center">
+          <p style="color: var(--text-muted); font-size: 0.875rem">
+            Don't have an account?
+            <a href="#" id="showRegister" style="color: var(--primary)"
+              >Register</a
+            >
+          </p>
+        </div>
+      </div>
+
+      
+      <div
+        id="registerCard"
+        class="card glass"
+        style="width: 100%; max-width: 400px; display: none"
+      >
+        <div style="text-align: center; margin-bottom: 2rem">
+          <h1>Register</h1>
+          <p style="color: var(--text-muted)">Join the team</p>
+        </div>
+
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="regUsername">Username</label>
+            <input type="text" id="regUsername" name="username" required />
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <input type="password" id="regPassword" name="password" required />
+          </div>
+          <div class="form-group">
+            <label for="regFullName">Full Name</label>
+            <input type="text" id="regFullName" name="fullName" required />
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%">
+            Register
+          </button>
+        </form>
+
+        <div style="margin-top: 1.5rem; text-align: center">
+          <p style="color: var(--text-muted); font-size: 0.875rem">
+            Already have an account?
+            <a href="#" id="showLogin" style="color: var(--primary)">Login</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="notification" class="notification glass"></div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
